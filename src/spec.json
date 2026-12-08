@@ -1,0 +1,323 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici, con andamento, confronti e verifiche dei dati.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Confronta i consumi rilevati e individua gli edifici con variazioni significative.",
+      "metrics": [
+        {
+          "label": "Consumo totale",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione sul mese precedente",
+          "value": "−4,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Rilevazioni complete",
+          "value": "94%"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/05/2026",
+          "2.460",
+          "−3,2%",
+          "Regolare"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/05/2026",
+          "3.180",
+          "−5,1%",
+          "Regolare"
+        ],
+        [
+          "Centro Nubi",
+          "Servizi",
+          "01/05/2026",
+          "1.920",
+          "+2,4%",
+          "Da verificare"
+        ],
+        [
+          "Biblioteca Oria",
+          "Cultura",
+          "01/05/2026",
+          "1.340",
+          "−6,0%",
+          "Regolare"
+        ],
+        [
+          "Palestra Timo",
+          "Sport",
+          "01/05/2026",
+          "2.780",
+          "−2,7%",
+          "Regolare"
+        ],
+        [
+          "Archivio Selce",
+          "Uffici",
+          "01/05/2026",
+          "1.610",
+          "+1,8%",
+          "Da verificare"
+        ],
+        [
+          "Sala Riva",
+          "Cultura",
+          "01/05/2026",
+          "1.050",
+          "−4,3%",
+          "Regolare"
+        ],
+        [
+          "Deposito Mirto",
+          "Servizi",
+          "01/05/2026",
+          "4.080",
+          "−7,2%",
+          "Regolare"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione",
+        "Stato"
+      ]
+    },
+    {
+      "id": "serie-storiche",
+      "title": "Serie storiche",
+      "description": "Consulta le rilevazioni mensili per edificio e categoria.",
+      "metrics": [
+        {
+          "label": "Rilevazioni nel periodo",
+          "value": "24"
+        },
+        {
+          "label": "Media mensile",
+          "value": "2.303 kWh"
+        },
+        {
+          "label": "Mese di picco",
+          "value": "01/02/2026"
+        },
+        {
+          "label": "Serie disponibili",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Fonte rilevazione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/03/2026",
+          "2.540",
+          "Contatore",
+          "Validato"
+        ],
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/04/2026",
+          "2.542",
+          "Contatore",
+          "Validato"
+        ],
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "01/05/2026",
+          "2.460",
+          "Contatore",
+          "Validato"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/03/2026",
+          "3.360",
+          "Contatore",
+          "Validato"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/04/2026",
+          "3.352",
+          "Contatore",
+          "Validato"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "01/05/2026",
+          "3.180",
+          "Contatore",
+          "Validato"
+        ],
+        [
+          "Centro Nubi",
+          "Servizi",
+          "01/03/2026",
+          "1.860",
+          "Stima",
+          "Da validare"
+        ],
+        [
+          "Centro Nubi",
+          "Servizi",
+          "01/04/2026",
+          "1.875",
+          "Contatore",
+          "Validato"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Mese",
+        "Consumo (kWh)",
+        "Fonte rilevazione",
+        "Stato"
+      ]
+    },
+    {
+      "id": "verifiche-consumi",
+      "title": "Verifiche consumi",
+      "description": "Esamina scostamenti e rilevazioni da confermare prima della chiusura mensile.",
+      "metrics": [
+        {
+          "label": "Da verificare",
+          "value": "3"
+        },
+        {
+          "label": "Scostamento medio",
+          "value": "+1,6%"
+        },
+        {
+          "label": "Verifiche concluse",
+          "value": "5"
+        },
+        {
+          "label": "Ultimo aggiornamento",
+          "value": "12/05/2026"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo rilevato (kWh)",
+        "Consumo atteso (kWh)",
+        "Scostamento",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Centro Nubi",
+          "01/05/2026",
+          "1.920",
+          "1.875",
+          "+2,4%",
+          "Da verificare"
+        ],
+        [
+          "Archivio Selce",
+          "01/05/2026",
+          "1.610",
+          "1.581",
+          "+1,8%",
+          "Da verificare"
+        ],
+        [
+          "Palazzo Lumo",
+          "01/05/2026",
+          "2.460",
+          "2.542",
+          "−3,2%",
+          "Confermato"
+        ],
+        [
+          "Scuola Vela",
+          "01/05/2026",
+          "3.180",
+          "3.352",
+          "−5,1%",
+          "Confermato"
+        ],
+        [
+          "Biblioteca Oria",
+          "01/05/2026",
+          "1.340",
+          "1.426",
+          "−6,0%",
+          "Confermato"
+        ],
+        [
+          "Palestra Timo",
+          "01/05/2026",
+          "2.780",
+          "2.857",
+          "−2,7%",
+          "Confermato"
+        ],
+        [
+          "Sala Riva",
+          "01/05/2026",
+          "1.050",
+          "1.097",
+          "−4,3%",
+          "Confermato"
+        ],
+        [
+          "Deposito Mirto",
+          "01/05/2026",
+          "4.080",
+          "4.397",
+          "−7,2%",
+          "Confermato"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo rilevato (kWh)",
+        "Consumo atteso (kWh)",
+        "Scostamento",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
